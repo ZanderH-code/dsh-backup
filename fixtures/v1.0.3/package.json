@@ -1,0 +1,8 @@
+{
+  "name": "dsh-backup",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 插件：改文件前自动留底，可按文件或快照恢复",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT"
+}
